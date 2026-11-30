@@ -29,7 +29,7 @@ final class ProfileForm
                             Grid::make(['default' => 1, 'md' => 2])->schema([
                                 TextInput::make('full_name')
                                     ->label('Nama Lengkap')
-                                    ->placeholder('Contoh: Muhammad Rofiq Aulia')
+                                    ->placeholder('Contoh: Azka Kasmito Putra')
                                     ->required()
                                     ->maxLength(255),
 

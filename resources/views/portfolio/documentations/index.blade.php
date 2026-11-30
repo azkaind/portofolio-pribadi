@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Dokumentasi, ERD & Blueprint Sistem — ' . ($profile->full_name ?? 'M. Rofiq Aulia'))
+@section('title', 'Dokumentasi, ERD & Blueprint Sistem — ' . ($profile->full_name ?? 'Azka Kasmito Putra'))
 @section('meta_description', 'Arsip dokumentasi rekayasa perangkat lunak, perancangan ERD database teroptimasi, diagram UML flowchart, dan blueprint arsitektur sistem.')
 
 @section('content')

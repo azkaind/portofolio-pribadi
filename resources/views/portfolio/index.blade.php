@@ -1,8 +1,8 @@
 @extends('layouts.app')
 
-@section('title', 'Portofolio M Rofiq Aulia')
+@section('title', 'Portofolio Azka Kasmito Putra')
 @section('body_class', 'page-home')
-@section('meta_description', 'Portofolio M. Rofiq Aulia, Sarjana Terapan Teknik Informatika. Berfokus pada IT Business Analyst, System Analyst, dan Software Engineer berbasis PHP Laravel.')
+@section('meta_description', 'Portofolio Azka Kasmito Putra, Sarjana Terapan Teknik Informatika. Berfokus pada IT Business Analyst, System Analyst, dan Software Engineer berbasis PHP Laravel.')
 @section('meta_keywords', 'Portofolio Software Engineer, System Analyst Indonesia, Business Analyst Fresh Graduate, Web Developer PHP Laravel, Teknik Informatika, continuous improvement')
 
 @section('content')
@@ -66,7 +66,7 @@
                 @if(!empty($profile->photo_path))
                     <img src="{{ asset('storage/' . $profile->photo_path) }}"
                          itemprop="image"
-                         alt="Foto profil {{ $profile->full_name ?? 'M. Rofiq Aulia' }} - System Analyst &amp; Software Engineer Indonesia"
+                         alt="Foto profil {{ $profile->full_name ?? 'Azka Kasmito Putra' }} - System Analyst &amp; Software Engineer Indonesia"
                          class="hero-portrait"
                          width="500"
                          height="500"
@@ -83,7 +83,7 @@
                          data-image-filename="{{ Str::slug($profile->full_name) }}-profile">
                 @else
                     <div class="hero-portrait-fallback">
-                        <span>{{ $profile->full_name ?? 'M. Rofiq Aulia' }}</span>
+                        <span>{{ $profile->full_name ?? 'Azka Kasmito Putra' }}</span>
                     </div>
                 @endif
             </div>
@@ -212,7 +212,7 @@
                                 <i class="bi bi-person-fill"></i>
                             </div>
                             <div>
-                                <p class="mb-0 fw-bold fs-6">{{ $profile->quote_author ?? 'M. Rofiq Aulia' }}</p>
+                                <p class="mb-0 fw-bold fs-6">{{ $profile->quote_author ?? 'Azka Kasmito Putra' }}</p>
                             </div>
                         </div>
                     </div>

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>@yield('title', 'Portofolio M Rofiq Aulia')</title>
+    <title>@yield('title', 'Portofolio Azka Kasmito Putra')</title>
     <!-- Google Fonts Preconnect & Stylesheet with display=swap -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,9 +24,9 @@
     <link rel="manifest" href="{{ asset('site.webmanifest') }}">
     <meta name="theme-color" content="#2F5BFF">
 
-    <meta name="description" content="@yield('meta_description', $settings['site_description'] ?? 'Portofolio M. Rofiq Aulia, Sarjana Terapan Teknik Informatika.')">
+    <meta name="description" content="@yield('meta_description', $settings['site_description'] ?? 'Portofolio Azka Kasmito Putra, Sarjana Terapan Teknik Informatika.')">
     <meta name="keywords" content="@yield('meta_keywords', $settings['meta_keywords'] ?? 'Portofolio Software Engineer, System Analyst Indonesia, Business Analyst Fresh Graduate, Web Developer PHP Laravel')">
-    <meta name="author" content="{{ $settings['author_name'] ?? 'M. Rofiq Aulia' }}">
+    <meta name="author" content="{{ $settings['author_name'] ?? 'Azka Kasmito Putra' }}">
     <link rel="canonical" href="{{ url()->current() }}">
 
     <!-- Google Search Console Verification -->
@@ -35,21 +35,21 @@
     <!-- Open Graph / Facebook / LinkedIn / WhatsApp -->
     <meta property="og:locale" content="id_ID">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="@yield('title', 'Portofolio M Rofiq Aulia')">
-    <meta property="og:description" content="@yield('meta_description', $settings['site_description'] ?? 'Portofolio M. Rofiq Aulia, Sarjana Terapan Teknik Informatika.')">
+    <meta property="og:title" content="@yield('title', 'Portofolio Azka Kasmito Putra')">
+    <meta property="og:description" content="@yield('meta_description', $settings['site_description'] ?? 'Portofolio Azka Kasmito Putra, Sarjana Terapan Teknik Informatika.')">
     <meta property="og:url" content="{{ url()->current() }}">
-    <meta property="og:site_name" content="{{ $profile->full_name ?? 'M. Rofiq Aulia' }}">
+    <meta property="og:site_name" content="{{ $profile->full_name ?? 'Azka Kasmito Putra' }}">
     <meta property="og:image" content="{{ !empty($profile->photo_path) ? asset('storage/' . $profile->photo_path) : asset('icon-512.png') }}">
     <meta property="og:image:secure_url" content="{{ !empty($profile->photo_path) ? asset('storage/' . $profile->photo_path) : asset('icon-512.png') }}">
     <meta property="og:image:type" content="image/png">
     <meta property="og:image:width" content="500">
     <meta property="og:image:height" content="500">
-    <meta property="og:image:alt" content="{{ $profile->full_name ?? 'M. Rofiq Aulia' }} - Foto Profil">
+    <meta property="og:image:alt" content="{{ $profile->full_name ?? 'Azka Kasmito Putra' }} - Foto Profil">
 
     <!-- Twitter Cards -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="@yield('title', 'Portofolio Professional')">
-    <meta name="twitter:description" content="@yield('meta_description', $settings['site_description'] ?? 'Portofolio M. Rofiq Aulia')">
+    <meta name="twitter:description" content="@yield('meta_description', $settings['site_description'] ?? 'Portofolio Azka Kasmito Putra')">
     <meta name="twitter:image" content="{{ !empty($profile->photo_path) ? asset('storage/' . $profile->photo_path) : asset('icon-512.png') }}">
 
     <!-- Structured Data (JSON-LD Schema) for Google Rich Snippets & Site Identity -->
@@ -62,8 +62,8 @@
                     '@type' => 'WebSite',
                     '@id' => url('/') . '#website',
                     'url' => url('/'),
-                    'name' => 'Portofolio M Rofiq Aulia',
-                    'alternateName' => ['Portofolio M. Rofiq Aulia', 'Rofiq.dev'],
+                    'name' => 'Portofolio Azka Kasmito Putra',
+                    'alternateName' => ['Portofolio Azka Kasmito Putra', 'Azka.dev'],
                     'publisher' => [
                         '@id' => url('/') . '#person',
                     ],
@@ -71,18 +71,18 @@
                 [
                     '@type' => 'Person',
                     '@id' => url('/') . '#person',
-                    'name' => $profile->full_name ?? 'M. Rofiq Aulia',
+                    'name' => $profile->full_name ?? 'Azka Kasmito Putra',
                     'jobTitle' => $profile->headline ?? 'System Analyst & Software Engineer',
                     'url' => url('/'),
                     'image' => [
                         '@type' => 'ImageObject',
                         'url' => $photoUrl,
-                        'caption' => $profile->full_name ?? 'M. Rofiq Aulia',
+                        'caption' => $profile->full_name ?? 'Azka Kasmito Putra',
                     ],
                     'sameAs' => [
-                        'https://www.linkedin.com/in/mrofiqaulia/',
-                        'https://www.instagram.com/rofiqsyfhdytllah/',
-                        'https://github.com/RofiqAulia/',
+                        'https://www.linkedin.com/in/azkaadev/',
+                        'https://www.instagram.com/azkaakhi/',
+                        'https://github.com/azkaind/',
                     ],
                     'knowsAbout' => [
                         'System Analysis',
@@ -111,11 +111,11 @@
     <header class="pill-navbar-container">
         <div class="container d-flex justify-content-center">
             <nav class="pill-navbar navbar navbar-expand-xl w-100" aria-label="Navigasi Utama">
-                <a class="navbar-brand fw-bold me-3 me-xl-4 d-flex align-items-center gap-2" href="{{ route('portfolio.home') }}" aria-label="Beranda Portofolio {{ $profile->full_name ?? 'M. Rofiq Aulia' }}">
+                <a class="navbar-brand fw-bold me-3 me-xl-4 d-flex align-items-center gap-2" href="{{ route('portfolio.home') }}" aria-label="Beranda Portofolio {{ $profile->full_name ?? 'Azka Kasmito Putra' }}">
                     <span class="inspo-brand-icon">
                         <i class="bi bi-code-slash"></i>
                     </span>
-                    <span class="font-heading fs-5">{{ $profile->full_name ?? 'Rofiq.dev' }}</span>
+                    <span class="font-heading fs-5">{{ $profile->full_name ?? 'Azka.dev' }}</span>
                 </a>
                 <button class="navbar-toggler border-0 shadow-none p-1" type="button" data-bs-toggle="collapse" data-bs-target="#portfolioNav" aria-controls="portfolioNav" aria-expanded="false" aria-label="Buka menu navigasi">
                     <span class="navbar-toggler-icon"></span>
@@ -187,10 +187,10 @@
                         <span class="inspo-brand-icon">
                             <i class="bi bi-code-slash"></i>
                         </span>
-                        <span class="mb-0 font-heading fs-5 fw-bold text-dark">{{ $profile->full_name ?? 'M. Rofiq Aulia' }}</span>
+                        <span class="mb-0 font-heading fs-5 fw-bold text-dark">{{ $profile->full_name ?? 'Azka Kasmito Putra' }}</span>
                     </div>
                     <p class="text-muted mb-0 small">
-                        {{ $settings['footer_copyright'] ?? '© 2026 M. Rofiq Aulia. All rights reserved.' }}
+                        {{ $settings['footer_copyright'] ?? '© 2026 Azka Kasmito Putra. All rights reserved.' }}
                     </p>
                 </div>
                 <div class="col-md-6 text-center text-md-end">
@@ -200,11 +200,11 @@
                                 @php
                                     $linkUrl = $link->url;
                                     if (str_contains(strtolower($link->platform), 'github') && ($linkUrl === 'https://github.com' || empty($linkUrl))) {
-                                        $linkUrl = 'https://github.com/RofiqAulia/';
+                                        $linkUrl = 'https://github.com/azkaind/';
                                     } elseif (str_contains(strtolower($link->platform), 'linkedin') && ($linkUrl === 'https://linkedin.com' || empty($linkUrl))) {
-                                        $linkUrl = 'https://www.linkedin.com/in/mrofiqaulia/';
+                                        $linkUrl = 'https://www.linkedin.com/in/azkaadev/';
                                     } elseif (str_contains(strtolower($link->platform), 'instagram') && ($linkUrl === 'https://instagram.com' || empty($linkUrl))) {
-                                        $linkUrl = 'https://www.instagram.com/rofiqsyfhdytllah/';
+                                        $linkUrl = 'https://www.instagram.com/azkaakhi/';
                                     }
                                 @endphp
                                 <a href="{{ $linkUrl }}" target="_blank" rel="noopener noreferrer" class="btn-social-icon" title="{{ $link->platform }}">
@@ -212,13 +212,13 @@
                                 </a>
                             @endforeach
                         @else
-                            <a href="https://github.com/RofiqAulia/" target="_blank" rel="noopener noreferrer" class="btn-social-icon" title="GitHub">
+                            <a href="https://github.com/azkaind/" target="_blank" rel="noopener noreferrer" class="btn-social-icon" title="GitHub">
                                 <i class="bi bi-github fs-5"></i>
                             </a>
-                            <a href="https://www.linkedin.com/in/mrofiqaulia/" target="_blank" rel="noopener noreferrer" class="btn-social-icon" title="LinkedIn">
+                            <a href="https://www.linkedin.com/in/azkaadev/" target="_blank" rel="noopener noreferrer" class="btn-social-icon" title="LinkedIn">
                                 <i class="bi bi-linkedin fs-5"></i>
                             </a>
-                            <a href="https://www.instagram.com/rofiqsyfhdytllah/" target="_blank" rel="noopener noreferrer" class="btn-social-icon" title="Instagram">
+                            <a href="https://www.instagram.com/azkaakhi/" target="_blank" rel="noopener noreferrer" class="btn-social-icon" title="Instagram">
                                 <i class="bi bi-instagram fs-5"></i>
                             </a>
                         @endif

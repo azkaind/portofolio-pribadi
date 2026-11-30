@@ -171,9 +171,9 @@ class ContactFormTest extends TestCase
 
         $response->assertRedirect();
 
-        // 1. Penerima (admin: mrofiqaulia@gmail.com) menerima notifikasi pesan baru
+        // 1. Penerima (admin: azkakasmito7@gmail.com) menerima notifikasi pesan baru
         Mail::assertSent(NewMessageNotificationMail::class, function ($mail) {
-            return $mail->hasTo('mrofiqaulia@gmail.com')
+            return $mail->hasTo('azkakasmito7@gmail.com')
                 && $mail->messageRecord->name === 'Budi Santoso'
                 && $mail->messageRecord->subject === 'Tawaran Kerjasama Website';
         });

@@ -73,7 +73,7 @@ class ContentVisibilityTest extends TestCase
         $user = User::factory()->create();
         Profile::factory()->create([
             'user_id' => $user->id,
-            'full_name' => 'M. Rofiq Aulia',
+            'full_name' => 'Azka Kasmito Putra',
             'photo_path' => 'profiles/photos/test_avatar.png',
         ]);
 
@@ -91,7 +91,7 @@ class ContentVisibilityTest extends TestCase
         $user = User::factory()->create();
         Profile::factory()->create([
             'user_id' => $user->id,
-            'full_name' => 'Rofiq No Photo',
+            'full_name' => 'Azka No Photo',
             'photo_path' => null,
         ]);
 

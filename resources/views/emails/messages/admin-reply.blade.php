@@ -99,7 +99,7 @@
     <div class="container">
         <div class="header">
             <h1>Balasan Pesan</h1>
-            <p>M. Rofiq Aulia - Portofolio</p>
+            <p>Azka Kasmito Putra - Portofolio</p>
         </div>
 
         <div class="content">
@@ -109,7 +109,7 @@
 
             <div class="closing">
                 <div>Salam hangat,</div>
-                <div class="author-name">M. Rofiq Aulia</div>
+                <div class="author-name">Azka Kasmito Putra</div>
                 <div class="author-role">Software Engineer & Solution Architect</div>
             </div>
 
@@ -121,7 +121,7 @@
         </div>
 
         <div class="footer">
-            Email ini dikirim oleh M. Rofiq Aulia melalui sistem Portofolio sebagai balasan resmi atas pesan Anda.
+            Email ini dikirim oleh Azka Kasmito Putra melalui sistem Portofolio sebagai balasan resmi atas pesan Anda.
         </div>
     </div>
 </body>

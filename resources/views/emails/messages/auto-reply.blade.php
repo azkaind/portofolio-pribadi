@@ -112,7 +112,7 @@
     <div class="container">
         <div class="header">
             <h1>Pesan Anda Telah Diterima</h1>
-            <p>Konfirmasi Otomatis Portofolio M. Rofiq Aulia</p>
+            <p>Konfirmasi Otomatis Portofolio Azka Kasmito Putra</p>
         </div>
 
         <div class="content">
@@ -139,7 +139,7 @@
 
             <div class="closing">
                 <div>Salam hangat,</div>
-                <div class="author-name">M. Rofiq Aulia</div>
+                <div class="author-name">Azka Kasmito Putra</div>
                 <div class="author-role">Software Engineer & Solution Architect</div>
             </div>
         </div>

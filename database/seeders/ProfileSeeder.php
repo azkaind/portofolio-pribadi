@@ -22,7 +22,7 @@ class ProfileSeeder extends Seeder
         $profile = Profile::first();
 
         $data = [
-            'full_name' => 'M. Rofiq Aulia',
+            'full_name' => 'Azka Kasmito Putra',
             'headline' => 'System Analyst & Software Engineer',
             'tagline' => 'Fresh graduate Sarjana Terapan Teknik Informatika dengan spesialisasi : analisis sistem dan rekayasa perangkat lunak. Berfokus menerjemahkan alur bisnis manual menjadi spesifikasi sistem yang terstruktur berbasis digital, serta mengotomatisasi proses kerja demi efisiensi dan peningkatan berkelanjutan (continuous improvement). Terbuka di posisi IT Business Analyst, System Analyst, IT Staff Programming dan Analis Data berbasis AI.',
             'bio' => 'Memadukan kemampuan analisis kebutuhan bisnis (requirements analysis, perancangan UML & ERD) dengan kecakapan teknis berbasis PHP/Laravel dan MySQL. Berorientasi pada struktur data ternormalisasi, prinsip kode bersih (OOP & SOLID), serta komitmen tinggi terhadap continuous improvement dan efisiensi operasional sistem.',
@@ -36,26 +36,26 @@ class ProfileSeeder extends Seeder
         } else {
             $profile = Profile::create(array_merge($data, [
                 'user_id' => $userId,
-                'email' => 'rofiq@rofiq.dev',
+                'email' => 'azka@azka.dev',
             ]));
         }
 
         $socialLinks = [
             [
                 'platform' => 'GitHub',
-                'url' => 'https://github.com/RofiqAulia/',
+                'url' => 'https://github.com/azkaind/',
                 'icon' => 'bi-github',
                 'sort_order' => 1,
             ],
             [
                 'platform' => 'LinkedIn',
-                'url' => 'https://www.linkedin.com/in/mrofiqaulia/',
+                'url' => 'https://www.linkedin.com/in/azkaadev/',
                 'icon' => 'bi-linkedin',
                 'sort_order' => 2,
             ],
             [
                 'platform' => 'Instagram',
-                'url' => 'https://www.instagram.com/rofiqsyfhdytllah/',
+                'url' => 'https://www.instagram.com/azkaakhi/',
                 'icon' => 'bi-instagram',
                 'sort_order' => 3,
             ],

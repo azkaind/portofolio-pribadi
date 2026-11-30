@@ -3,12 +3,12 @@
     <div class="grid grid-cols-2 gap-2">
         <div>
             <span class="font-semibold text-primary-600">Admin (Akses Penuh):</span><br>
-            <span class="font-mono text-[11px]">admin@rofiq.dev</span><br>
+            <span class="font-mono text-[11px]">admin@azka.dev</span><br>
             <span class="font-mono text-[11px]">password123</span>
         </div>
         <div>
             <span class="font-semibold text-gray-600">Editor (Terbatas):</span><br>
-            <span class="font-mono text-[11px]">editor@rofiq.dev</span><br>
+            <span class="font-mono text-[11px]">editor@azka.dev</span><br>
             <span class="font-mono text-[11px]">password123</span>
         </div>
     </div>

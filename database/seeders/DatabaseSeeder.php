@@ -29,9 +29,9 @@ class DatabaseSeeder extends Seeder
     {
         // 1. Akun Admin Awal & Editor
         $admin = User::updateOrCreate(
-            ['email' => 'admin@rofiq.dev'],
+            ['email' => 'admin@azka.dev'],
             [
-                'name' => 'M. Rofiq Aulia',
+                'name' => 'Azka Kasmito Putra',
                 'password' => Hash::make('password123'),
                 'role' => UserRole::Admin,
                 'is_active' => true,
@@ -40,7 +40,7 @@ class DatabaseSeeder extends Seeder
         );
 
         User::updateOrCreate(
-            ['email' => 'editor@rofiq.dev'],
+            ['email' => 'editor@azka.dev'],
             [
                 'name' => 'Editor Portfolio',
                 'password' => Hash::make('password123'),
@@ -54,15 +54,15 @@ class DatabaseSeeder extends Seeder
         $profile = Profile::updateOrCreate(
             ['user_id' => $admin->id],
             [
-                'full_name' => 'M. Rofiq Aulia',
+                'full_name' => 'Azka Kasmito Putra',
                 'headline' => 'System Analyst & Software Engineer',
                 'tagline' => 'Fresh graduate Sarjana Terapan Teknik Informatika dengan spesialisasi : analisis sistem dan rekayasa perangkat lunak. Berfokus menerjemahkan alur bisnis manual menjadi spesifikasi sistem yang terstruktur berbasis digital, serta mengotomatisasi proses kerja demi efisiensi dan peningkatan berkelanjutan (continuous improvement). Terbuka di posisi IT Business Analyst, System Analyst, IT Staff Programming dan Analis Data berbasis AI.',
                 'bio' => 'Memadukan kemampuan analisis kebutuhan bisnis (requirements analysis, perancangan UML & ERD) dengan kecakapan teknis berbasis PHP/Laravel dan MySQL. Berorientasi pada struktur data ternormalisasi, prinsip kode bersih (OOP & SOLID), serta komitmen tinggi terhadap continuous improvement dan efisiensi operasional sistem.',
-                'email' => 'rofiq@rofiq.dev',
+                'email' => 'azka@azka.dev',
                 'phone' => '+62 822-2803-5426',
                 'location' => 'Malang, Indonesia',
                 'quote_text' => 'Bermula Dengan Bismillah Berkahir Dengan Alhamdulillah.',
-                'quote_author' => 'M. Rofiq Aulia',
+                'quote_author' => 'Azka Kasmito Putra',
                 'is_open_to_work' => true,
             ]
         );
@@ -70,15 +70,15 @@ class DatabaseSeeder extends Seeder
         // Social Links
         SocialLink::updateOrCreate(
             ['profile_id' => $profile->id, 'platform' => 'GitHub'],
-            ['url' => 'https://github.com/RofiqAulia/', 'icon' => 'bi-github', 'sort_order' => 1, 'is_active' => true]
+            ['url' => 'https://github.com/azkaind/', 'icon' => 'bi-github', 'sort_order' => 1, 'is_active' => true]
         );
         SocialLink::updateOrCreate(
             ['profile_id' => $profile->id, 'platform' => 'LinkedIn'],
-            ['url' => 'https://www.linkedin.com/in/mrofiqaulia/', 'icon' => 'bi-linkedin', 'sort_order' => 2, 'is_active' => true]
+            ['url' => 'https://www.linkedin.com/in/azkaadev/', 'icon' => 'bi-linkedin', 'sort_order' => 2, 'is_active' => true]
         );
         SocialLink::updateOrCreate(
             ['profile_id' => $profile->id, 'platform' => 'Instagram'],
-            ['url' => 'https://www.instagram.com/rofiqsyfhdytllah/', 'icon' => 'bi-instagram', 'sort_order' => 3, 'is_active' => true]
+            ['url' => 'https://www.instagram.com/azkaakhi/', 'icon' => 'bi-instagram', 'sort_order' => 3, 'is_active' => true]
         );
 
         // 3. Technologies
@@ -234,13 +234,13 @@ class DatabaseSeeder extends Seeder
 
         // 7. Site Settings
         $settings = [
-            'site_title' => 'Portofolio M Rofiq Aulia',
+            'site_title' => 'Portofolio Azka Kasmito Putra',
             'site_description' => 'Website portofolio individu senior Laravel developer yang menyajikan proyek unggulan, keahlian, dan riwayat pengalaman.',
             'meta_keywords' => 'laravel developer, software engineer, web developer indonesia, backend engineer',
-            'author_name' => 'M. Rofiq Aulia',
-            'contact_email' => 'rofiq@rofiq.dev',
+            'author_name' => 'Azka Kasmito Putra',
+            'contact_email' => 'azka@azka.dev',
             'contact_phone' => '+62 812-3456-7890',
-            'footer_copyright' => '© 2026 M. Rofiq Aulia. All rights reserved.',
+            'footer_copyright' => '© 2026 Azka Kasmito Putra. All rights reserved.',
         ];
         foreach ($settings as $key => $val) {
             SiteSetting::updateOrCreate(['key' => $key], ['value' => $val, 'group' => 'general']);
@@ -252,7 +252,7 @@ class DatabaseSeeder extends Seeder
             [
                 'name' => 'Budi Santoso',
                 'subject' => 'Tawaran Proyek Pengembangan Web Enterprise',
-                'body' => 'Halo Mas Rofiq, kami sangat tertarik dengan portofolio Anda dan ingin mendiskusikan kerja sama proyek pembuatan sistem internal perusahaan.',
+                'body' => 'Halo Mas Azka, kami sangat tertarik dengan portofolio Anda dan ingin mendiskusikan kerja sama proyek pembuatan sistem internal perusahaan.',
                 'status' => MessageStatus::New,
                 'ip_address' => '127.0.0.1',
             ]

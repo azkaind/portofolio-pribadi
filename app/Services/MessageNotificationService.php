@@ -23,7 +23,7 @@ class MessageNotificationService
 {
     /**
      * Kirim notifikasi lengkap:
-     * 1. Email ke penerima (admin: mrofiqaulia@gmail.com)
+     * 1. Email ke penerima (admin: azkakasmito7@gmail.com)
      * 2. Email auto-reply konfirmasi ke pengirim pesan ($message->email)
      * 3. Notifikasi real-time in-app di dashboard admin Filament
      */
@@ -37,10 +37,10 @@ class MessageNotificationService
     public function notifyReceiver(Message $message): void
     {
         try {
-            $adminEmail = SiteSetting::get('contact_email') ?: config('mail.from.address', 'mrofiqaulia@gmail.com');
+            $adminEmail = SiteSetting::get('contact_email') ?: config('mail.from.address', 'azkakasmito7@gmail.com');
 
             $recipients = array_unique(array_filter([
-                'mrofiqaulia@gmail.com',
+                'azkakasmito7@gmail.com',
                 $adminEmail,
             ]));
 

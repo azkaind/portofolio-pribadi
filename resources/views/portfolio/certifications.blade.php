@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
-@section('title', 'Penghargaan & Sertifikasi — ' . ($profile->full_name ?? 'M. Rofiq Aulia'))
-@section('meta_description', 'Arsip kredensial resmi, hak cipta karya (HKI), sertifikasi kompetensi, dan apresiasi capaian profesional M. Rofiq Aulia.')
+@section('title', 'Penghargaan & Sertifikasi — ' . ($profile->full_name ?? 'Azka Kasmito Putra'))
+@section('meta_description', 'Arsip kredensial resmi, hak cipta karya (HKI), sertifikasi kompetensi, dan apresiasi capaian profesional Azka Kasmito Putra.')
 
 @section('content')
 <div class="container py-4">

@@ -59,7 +59,7 @@ Mengambil data profil pemilik portofolio beserta tautan media sosial aktif.
 {
   "data": {
     "id": 1,
-    "full_name": "M. Rofiq Aulia",
+    "full_name": "Azka Kasmito Putra",
     "headline": "Senior Full-Stack Developer & Software Architect",
     "tagline": "Membangun aplikasi web berkinerja tinggi...",
     "bio": "Pengembang perangkat lunak dengan pengalaman dalam ekosistem PHP/Laravel...",
@@ -69,7 +69,7 @@ Mengambil data profil pemilik portofolio beserta tautan media sosial aktif.
     "phone": "+62 812-3456-7890",
     "location": "Jakarta, Indonesia",
     "quote_text": "Kerapian arsitektur kode hari ini adalah kemudahan inovasi di masa depan.",
-    "quote_author": "M. Rofiq Aulia",
+    "quote_author": "Azka Kasmito Putra",
     "is_open_to_work": true,
     "social_links": [
       {

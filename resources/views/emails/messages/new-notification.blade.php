@@ -160,7 +160,7 @@
         </div>
 
         <div class="footer">
-            Email ini dikirim otomatis oleh sistem notifikasi Portofolio M. Rofiq Aulia.
+            Email ini dikirim otomatis oleh sistem notifikasi Portofolio Azka Kasmito Putra.
         </div>
     </div>
 </body>
