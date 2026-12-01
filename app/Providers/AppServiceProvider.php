@@ -14,6 +14,7 @@ use App\Observers\ProjectObserver;
 use App\Services\LocalAttachmentStorage;
 use App\Services\VisitorHasher;
 use Illuminate\Support\Facades\Storage;
+use Illuminate\Support\Facades\URL;
 use Illuminate\Support\ServiceProvider;
 
 class AppServiceProvider extends ServiceProvider
@@ -37,6 +38,10 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
+        if (config('app.env') === 'production') {
+            URL::forceScheme('https');
+        }
+
         Project::observe(ProjectObserver::class);
         Experience::observe(ExperienceObserver::class);
         ExperienceAttachment::observe(ExperienceAttachmentObserver::class);
