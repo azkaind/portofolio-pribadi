@@ -33,6 +33,22 @@ class TechnologySeeder extends Seeder
             'Redis' => ['slug' => 'redis', 'icon_path' => 'logo/redis-logo.svg'],
             'Vue.js' => ['slug' => 'vue-js', 'icon_path' => 'logo/vue-logo.svg'],
             'React' => ['slug' => 'react', 'icon_path' => 'logo/react-logo.svg'],
+            'Java' => ['slug' => 'java', 'icon_path' => 'logo/java-logo.svg'],
+            'Flutter' => ['slug' => 'flutter', 'icon_path' => 'logo/flutter-logo.svg'],
+            'Dart' => ['slug' => 'dart', 'icon_path' => 'logo/dart-logo.svg'],
+            'Computer Vision' => ['slug' => 'computer-vision', 'icon_path' => 'logo/computer-vision-logo.svg'],
+            'Convolutional Neural Network (CNN)' => ['slug' => 'convolutional-neural-network-(cnn)', 'icon_path' => 'logo/cnn-logo.svg'],
+            'Firebase' => ['slug' => 'firebase', 'icon_path' => 'logo/firebase-logo.svg'],
+            'JavaScript' => ['slug' => 'javascript', 'icon_path' => 'logo/js-logo.svg'],
+            'ISO 27001' => ['slug' => 'iso-27001', 'icon_path' => 'logo/iso-27001.svg'],
+            'PostgreSQL' => ['slug' => 'postgresql', 'icon_path' => 'logo/postgresql-logo.svg'],
+            'Angular' => ['slug' => 'angular', 'icon_path' => 'logo/angular-logo.svg'],
+            'Python' => ['slug' => 'python', 'icon_path' => 'logo/python-logo.svg'],
+            'Java Spring Boot' => ['slug' => 'java-spring-boot', 'icon_path' => 'logo/java-spring-boot-logo.svg'],
+            'Nuxt.js' => ['slug' => 'nuxt-js', 'icon_path' => 'logo/nuxt-js-logo.svg'],
+            'Golang' => ['slug' => 'golang', 'icon_path' => 'logo/golang-logo.svg'],
+            'Apache Jmeter' => ['slug' => 'apache-jmeter', 'icon_path' => 'logo/apache-jmeter-logo.svg'],
+            'Google Colab' => ['slug' => 'google-colab', 'icon_path' => 'logo/google-colab-logo.svg'],
         ];
 
         foreach ($techs as $name => $data) {

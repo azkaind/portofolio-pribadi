@@ -82,6 +82,22 @@
                 'sharepoint' => 'logo/sharepoint.svg',
                 'power-automate' => 'logo/power-automate-logo.svg',
                 'automate' => 'logo/automate-logo.svg',
+                'java' => 'logo/java-logo.svg',
+                'flutter' => 'logo/flutter-logo.svg',
+                'dart' => 'logo/dart-logo.svg',
+                'computer-vision' => 'logo/computer-vision-logo.svg',
+                'convolutional-neural-network-(cnn)' => 'logo/cnn-logo.svg',
+                'firebase' => 'logo/firebase-logo.svg',
+                'javascript' => 'logo/js-logo.svg',
+                'postgre-sql' => 'logo/postgre-sql-logo.svg',
+                'angular' => 'logo/angular-logo.svg',
+                'python' => 'logo/python-logo.svg',
+                'java-spring-boot' => 'logo/java-spring-boot.svg',
+                'nuxt-js' => 'logo/nuxt-js-logo.svg',
+                'golang' => 'logo/golang-logo.svg',
+                'apache-jmeter' => 'logo/apache-jmeter-logo.svg',
+                'google-colab' => 'logo/google-colab-logo.svg',
+                'iso-27001' => 'logo/iso-27001.svg',
             ];
 
             if (isset($svgMap[$slug])) {

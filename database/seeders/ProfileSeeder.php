@@ -23,11 +23,11 @@ class ProfileSeeder extends Seeder
 
         $data = [
             'full_name' => 'Azka Kasmito Putra',
-            'headline' => 'System Analyst & Software Engineer',
-            'tagline' => 'Fresh graduate Sarjana Terapan Teknik Informatika dengan spesialisasi : analisis sistem dan rekayasa perangkat lunak. Berfokus menerjemahkan alur bisnis manual menjadi spesifikasi sistem yang terstruktur berbasis digital, serta mengotomatisasi proses kerja demi efisiensi dan peningkatan berkelanjutan (continuous improvement). Terbuka di posisi IT Business Analyst, System Analyst, IT Staff Programming dan Analis Data berbasis AI.',
-            'bio' => 'Memadukan kemampuan analisis kebutuhan bisnis (requirements analysis, perancangan UML & ERD) dengan kecakapan teknis berbasis PHP/Laravel dan MySQL. Berorientasi pada struktur data ternormalisasi, prinsip kode bersih (OOP & SOLID), serta komitmen tinggi terhadap continuous improvement dan efisiensi operasional sistem.',
+            'headline' => 'Software Engineer & System Analyst',
+            'tagline' => 'Fresh graduate Sarjana Terapan Teknik Informatika dengan kemampuan analitis dan ketertarikan pada analisis proses kerja, pengolahan data, serta peningkatan efisiensi operasional. Memiliki pemahaman dalam analisis dan pemodelan sistem, identifikasi alur proses, serta pengolahan basis data menggunakan SQL dan MySQL. Terbiasa berpikir sistematis dalam mengidentifikasi permasalahan, menganalisis informasi, dan merumuskan solusi untuk mendukung efektivitas proses kerja. Memiliki motivasi untuk mempelajari proses produksi, melakukan analisis produktivitas, serta berkontribusi dalam upaya perbaikan berkelanjutan (continuous improvement) di lingkungan industri.',
+            'bio' => 'Fresh graduate Sarjana Terapan Teknik Informatika dengan minat pada pengembangan sistem informasi, analisis kebutuhan bisnis, dan rekayasa perangkat lunak. Memiliki pemahaman dalam analisis proses bisnis, identifikasi kebutuhan pengguna, serta perancangan sistem menggunakan UML, Use Case, dan Software Development Life Cycle (SDLC). Didukung kemampuan pengembangan aplikasi menggunakan PHP, Laravel, Java, Python, dan JavaScript, serta pengelolaan basis data menggunakan SQL dan MySQL. Adaptif, memiliki kemampuan berpikir analitis, dan berorientasi pada pemecahan masalah melalui pengembangan solusi digital yang efektif dan efisien. Terbuka terhadap peluang karier sebagai Programmer, System Analyst, Software Developer, maupun IT Staff.',
             'location' => 'Malang, Indonesia',
-            'phone' => '+62 822-2803-5426',
+            'phone' => '+62 896-8291-2192',
             'is_open_to_work' => true,
         ];
 

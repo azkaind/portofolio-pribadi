@@ -4,12 +4,12 @@
         <div>
             <span class="font-semibold text-primary-600">Admin (Akses Penuh):</span><br>
             <span class="font-mono text-[11px]">admin@azka.dev</span><br>
-            <span class="font-mono text-[11px]">password123</span>
+            <span class="font-mono text-[11px]">@kalenderazlita7</span>
         </div>
         <div>
             <span class="font-semibold text-gray-600">Editor (Terbatas):</span><br>
             <span class="font-mono text-[11px]">editor@azka.dev</span><br>
-            <span class="font-mono text-[11px]">password123</span>
+            <span class="font-mono text-[11px]">@kalenderazlita7</span>
         </div>
     </div>
     <div class="mt-2 pt-2 border-t border-gray-200 dark:border-gray-700 text-[11px] text-gray-500">
